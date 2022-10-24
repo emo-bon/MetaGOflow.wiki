@@ -2,6 +2,7 @@
 * [metaGOflow overview][overview]
   * [Input][input]
   * [Output][output]
+  * [Provenance][provenance]
 * [Installation][installation]
   * [Dependencies][installation-dependencies]
   * [Init the workflow][installation-init-workflow]
@@ -13,6 +14,7 @@
 [overview]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview
 [input]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#input
 [output]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#output
+[provenance]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#provenance
 [installation]: https://github.com/emo-bon/pipeline-v5/wiki/Installation
 [installation-dependencies]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#dependencies
 [installation-init-workflow]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#init-the-workflow
