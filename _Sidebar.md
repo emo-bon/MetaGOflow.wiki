@@ -1,4 +1,4 @@
-# My menu
+# metaGOflow wiki
 * [About metaGOflow][About-metaGOflow]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
