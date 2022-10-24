@@ -6,4 +6,4 @@
 
 [About-metaGOflow]: https://github.com/emo-bon/pipeline-v5/wiki/About-metaGOflow
 [installation]: https://github.com/emo-bon/pipeline-v5/wiki/Installation
-[dependencies]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#dependencies
+[installation][dependencies]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#dependencies
