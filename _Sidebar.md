@@ -6,7 +6,7 @@
   * [Run tests][installation-tests]
 * [Customize your analysis][customize-analysis]
   * [The config.yml file][customize-analysis-config]
-  * [Running on an HPC environment][]
+  * [Running on an HPC environment][customize-analysis-hpc]
 
 [About-metaGOflow]: https://github.com/emo-bon/pipeline-v5/wiki/About-metaGOflow
 [installation]: https://github.com/emo-bon/pipeline-v5/wiki/Installation
