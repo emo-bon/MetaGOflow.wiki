@@ -1,7 +1,5 @@
 Welcome to the metaGOflow wiki!
 
-## The steps
-
 ## Input 
 
 Input files for metaGOflow
