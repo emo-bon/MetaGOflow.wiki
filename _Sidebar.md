@@ -1,5 +1,7 @@
 # metaGOflow wiki
 * [About metaGOflow][About-metaGOflow]
+  * [Input][input]
+  * [Output][output]
 * [Installation][installation]
   * [Dependencies][installation-dependencies]
   * [Init the workflow][installation-init-workflow]
@@ -16,3 +18,5 @@
 [customize-analysis]: https://github.com/emo-bon/pipeline-v5/wiki/Customize-your-analysis
 [customize-analysis-config]: https://github.com/emo-bon/pipeline-v5/wiki/Customize-your-analysis#the-configyml-file
 [customize-analysis-hpc]: https://github.com/emo-bon/pipeline-v5/wiki/Customize-your-analysis#running-on-a-hpc-environment
+[input]: https://github.com/emo-bon/pipeline-v5/wiki/About-metaGOflow#input
+[output]: https://github.com/emo-bon/pipeline-v5/wiki/About-metaGOflow#output
