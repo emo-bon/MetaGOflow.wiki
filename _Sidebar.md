@@ -1,5 +1,5 @@
 # metaGOflow wiki
-* [About metaGOflow][About-metaGOflow]
+* [metaGOflow overview][About-metaGOflow]
   * [Input][input]
   * [Output][output]
 * [Installation][installation]
