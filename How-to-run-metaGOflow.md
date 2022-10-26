@@ -110,8 +110,9 @@ To enable Singularity, you need to add the `-s` argument when calling metaGOflow
 ./run_wf.sh -e ENA_RUN_ACCESSION_NUMBER -d OUTPUT_FOLDER_NAME -n PREFIX_FOR_OUTPUT_FILES -s
 ```
 
-In addition, there is a case where Singularity images need to be force-pulled. 
-In this case, you need to run the [get_singularity_images.sh](https://github.com/emo-bon/pipeline-v5/blob/develop/Installation/get_singularity_images.sh).
+In case Singularity runs fail with an error message mentioning that a `.sif` file is missing, 
+you need to force-pull the images to be used from metaGOflow. 
+To make things easier, we have built the [get_singularity_images.sh](https://github.com/emo-bon/pipeline-v5/blob/develop/Installation/get_singularity_images.sh) to do so.
 
 ```
 cd Installation
