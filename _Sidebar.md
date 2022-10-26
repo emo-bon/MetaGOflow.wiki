@@ -10,6 +10,7 @@
 * [How to run metaGOflow][run-wf]
   * [Using local files][run-wf-local]
   * [Using ENA accession number][run-wf-ena]
+  * [The `config.yml` file][run-wf-config]
   * [Run in an HPC][run-wf-hpc]
   * [Docker or Singularity][run-wf-container]
 
@@ -27,3 +28,4 @@
 [run-wf-local]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#using-local-raw-data-files
 [run-wf-ena]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#using-an-ena-accession-id
 [run-wf-hpc]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#run-in-hpc
+[run-wf-config]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#the-configyml-file
