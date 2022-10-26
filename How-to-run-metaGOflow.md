@@ -4,14 +4,14 @@ To demonstrate how one may run the metaGOflow workflow, we will use a marine Ill
 
 ## Using local raw data files
 
-In case you have your raw data locally, then you can run metaGOflow by providing the forward and the reverse reads accordingly:
+In case you have your raw data locally, you can run metaGOflow by providing the forward and the reverse reads accordingly:
 
 ```
 ./run_wf.sh -f SAMPLE_1.fastq.gz -r SAMPLE_2.fastq.gz -n PREFIX_FOR_OUTPUT_FILES -d OUTPUT_FOLDER_NAME
 ```
 
 
-## Using an ENA accession id
+## Using an ENA run accession id
 
 If your raw data are stored either as public or private data in ENA, 
 then,
@@ -27,15 +27,15 @@ then,
 
 ## The `config.yml` file
 
-The `config.yml` file includes all the parameters of the metaGOflow workflow that the user can set. 
+The `config.yml` file includes all the parameters of the metaGOflow that the user can set. 
 
-* The steps of the workflow to be performed. **Remember!** You can run later steps of the workflow (e.g. the functional annotation of the reads) at a later point, but you always need to:
-  * have run the previous steps at a previous time 
+* The steps of the workflow to be performed. **Remember!** You can run certain steps of the workflow (e.g. the functional annotation of the reads) at a later point, but you always need to:
+  * have run the previous steps previously 
   * keep track of the required files (see last bullet)
 * The number of threads to be used. 
-* Sequences filtering related parameters. You may check on the [`fastp` documentation](https://github.com/OpenGene/fastp) for that. 
-* Assembly and functional related parameters that to a great extent define the computing time of their corresponding steps
-* In case that later steps of the workflow are to be performed, based on metaGOflow output files of previous runs for a sample, you need to provide the path of certain files, depending on the step you are about to perform. 
+* Sequence filtering related parameters. You may check on the [`fastp` documentation](https://github.com/OpenGene/fastp) for that. 
+* Assembly and functional related parameters that to a great extent define the computing time of their corresponding steps.
+* In case that later steps of the workflow are to be performed, based on metaGOflow output files of previous runs for a given sample, you need to provide the path of certain files, depending on the step you want to perform. 
 For example, assuming you are about to perform the assembly step while you have previously performed the taxonomy inventory one. 
 In this case, your `config.yml` file has to look something like that: 
 ```
@@ -81,12 +81,12 @@ For example, in case of [SLURM](https://slurm.schedmd.com/documentation.html) yo
 ```
 
 Apparently, you need to make sure that in the node metaGOflow will run, all its dependencies will be fulfilled. 
-
+We advise you to contact your HPC system administrators, for guidance on how to submit jobs as each HPC may use a different workload manager. 
 
 ## Docker or Singularity 
 
-metaGOflow may run using Docker (default) or Singularity container technology. 
-To enable Singularity, you may add the `-s` argument when calling metaGOflow. 
+metaGOflow can run using Docker (default) or Singularity container technology. 
+To enable Singularity, you should add the `-s` argument when calling metaGOflow. 
 In addition, there is a case where Singularity images need to be force-pulled. 
 In this case, you need to run the [get_singularity_images.sh](https://github.com/emo-bon/pipeline-v5/blob/develop/Installation/get_singularity_images.sh).
 
