@@ -1,9 +1,25 @@
 Welcome to the metaGOflow wiki!
 
+metaGOflow supports:
+* the fast inference of taxonomic profiles from shotgun metagenomics data based on rRNA genes and their mOTUs
+* the functional annotation of the raw reads
+* theis assembly using the MEGAHIT algorithm
+
+![metagoworkflow_svg](https://raw.githubusercontent.com/emo-bon/pipeline-v5/develop/workflows/gos_wf.svg)
+
+
 ## Input 
 
-Input files for metaGOflow
+metaGOflow's main input files are: 
+* forward and reverse `.fastq` files of shotgun metagenomics data, that can be either local or retrieved through an ENA run accession number, and 
+* the `config.yml` file, where the user provides all the necessary parameter values for the workflow to run. 
 
+
+### The `config.yml` file
+
+### Raw `.fastq` data local
+
+### ENA accession id
 
 ## Output
 
