@@ -31,11 +31,29 @@ The `config.yml` file includes all the parameters of the metaGOflow workflow tha
 
 * The steps of the workflow to be performed. **Remember!** You can run later steps of the workflow (e.g. the functional annotation of the reads) at a later point, but you always need to:
   * have run the previous steps at a previous time 
-  * keep track of the required files (see )
+  * keep track of the required files (see last bullet)
 * The number of threads to be used. 
 * Sequences filtering related parameters. You may check on the [`fastp` documentation](https://github.com/OpenGene/fastp) for that. 
 * Assembly and functional related parameters that to a great extent define the computing time of their corresponding steps
+* In case that later steps of the workflow are to be performed, based on metaGOflow output files of previous runs for a sample, you need to provide the path of certain files, depending on the step you are about to perform. 
+For example, assuming you are about to perform the assembly step while you have previously performed the taxonomy inventory one. 
+In this case, your `config.yml` file has to look something like that: 
+```
+qc_and_merge_step: false
+taxonomic_inventory: false
+cgc_step: false
+reads_functional_annotation: false
+assemble: true
 
+processed_read_files: 
+  - class: File
+    path:  /PATH_TO_/SAMPLE_1_clean.fastq.trimmed.fasta
+  - class: File
+    path:  /PATH_TO_/SAMPLE_2_clean.fastq.trimmed.fasta
+
+```
+
+Have a thorough look on the notes at the `config.yml` file regarding which files are required to perform the various steps. 
 
 
 
