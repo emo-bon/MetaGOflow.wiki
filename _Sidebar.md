@@ -8,10 +8,11 @@
   * [Output][output]
   * [Provenance][provenance]
 * [How to run metaGOflow][run-wf]
-  * [Docker or Singularity][run-wf-container]
   * [Using local files][run-wf-local]
   * [Using ENA accession number][run-wf-ena]
   * [Run in an HPC][run-wf-hpc]
+  * [Docker or Singularity][run-wf-container]
+
 
 [overview]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview
 [input]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#input
