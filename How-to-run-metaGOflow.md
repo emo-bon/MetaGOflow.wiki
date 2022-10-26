@@ -102,7 +102,14 @@ We advise you to contact your HPC system administrators, for guidance on how to 
 ## Docker or Singularity 
 
 metaGOflow can run using Docker (default) or Singularity container technology. 
-To enable Singularity, you should add the `-s` argument when calling metaGOflow. 
+By default, metaGOflow will use Docker; therefore, in this case Docker is a dependency for the workflow to run. 
+
+To enable Singularity, you need to add the `-s` argument when calling metaGOflow: 
+
+```
+./run_wf.sh -e ENA_RUN_ACCESSION_NUMBER -d OUTPUT_FOLDER_NAME -n PREFIX_FOR_OUTPUT_FILES -s
+```
+
 In addition, there is a case where Singularity images need to be force-pulled. 
 In this case, you need to run the [get_singularity_images.sh](https://github.com/emo-bon/pipeline-v5/blob/develop/Installation/get_singularity_images.sh).
 
@@ -110,6 +117,4 @@ In this case, you need to run the [get_singularity_images.sh](https://github.com
 cd Installation
 bash get_singularity_images.sh
 ```
-
-Thus, to run metaGOflow using Singularity, run:
-
+Now, you are ready to run metaGOflow with Singularity!
