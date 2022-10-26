@@ -101,7 +101,7 @@ We advise you to contact your HPC system administrators, for guidance on how to 
 
 ## Docker or Singularity 
 
-metaGOflow can run using Docker (default) or Singularity container technology. 
+metaGOflow supports both Docker (default) and Singularity container technologies. 
 By default, metaGOflow will use Docker; therefore, in this case Docker is a dependency for the workflow to run. 
 
 To enable Singularity, you need to add the `-s` argument when calling metaGOflow: 
