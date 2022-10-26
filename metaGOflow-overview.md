@@ -15,11 +15,22 @@ metaGOflow's main input files are:
 * the `config.yml` file, where the user provides all the necessary parameter values for the workflow to run. 
 
 
+### metaGOflow arguments
+
+| argument  | description |
+|-----------|:------:|
+| -n |        |
+| -s |        |
+| -d |        |
+| -f |        |
+| -r |        |
+
+
 ### The `config.yml` file
 
-### Raw `.fastq` data local
+### Raw data `.fastq`
 
-### ENA accession id
+
 
 ## Output
 
