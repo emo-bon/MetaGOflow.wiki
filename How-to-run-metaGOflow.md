@@ -7,7 +7,7 @@ To demonstrate how one may run the metaGOflow workflow, we will use a marine Ill
 In case you have your raw data locally, you can run metaGOflow by providing the forward and the reverse reads accordingly:
 
 ```
-./run_wf.sh -f SAMPLE_1.fastq.gz -r SAMPLE_2.fastq.gz -n PREFIX_FOR_OUTPUT_FILES -d OUTPUT_FOLDER_NAME
+./run_wf.sh -f SAMPLE_R1.fastq.gz -r SAMPLE_R2.fastq.gz -n PREFIX_FOR_OUTPUT_FILES -d OUTPUT_FOLDER_NAME
 ```
 
 
@@ -35,7 +35,7 @@ The `config.yml` file includes all the parameters of the metaGOflow that the use
 * The number of threads to be used. 
 * Sequence filtering related parameters. You may check on the [`fastp` documentation](https://github.com/OpenGene/fastp) for that. 
 * Assembly and functional related parameters that to a great extent define the computing time of their corresponding steps.
-* In case that later steps of the workflow are to be performed, based on metaGOflow output files of previous runs for a given sample, you need to provide the path of certain files, depending on the step you want to perform. 
+* In case that later steps of the metaGOflow are to be performed, based on metaGOflow output files of previous runs for a given sample, you need to provide the path of certain files, depending on the step you want to perform. 
 For example, assuming you are about to perform the assembly step while you have previously performed the taxonomy inventory one. 
 In this case, your `config.yml` file has to look something like that: 
 ```
@@ -47,9 +47,25 @@ assemble: true
 
 processed_read_files: 
   - class: File
-    path:  /PATH_TO_/SAMPLE_1_clean.fastq.trimmed.fasta
+    path:  /PATH_TO_/SAMPLE_R1_clean.fastq.trimmed.fasta
   - class: File
-    path:  /PATH_TO_/SAMPLE_2_clean.fastq.trimmed.fasta
+    path:  /PATH_TO_/SAMPLE_R2_clean.fastq.trimmed.fasta
+
+```
+
+* In case that you want to run metaGOflow only for the taxonomic inventory step, your `config.yml` file has to look something like that: 
+```
+qc_and_merge_step: true
+taxonomic_inventory: true
+cgc_step: false
+reads_functional_annotation: false
+assemble: false
+
+processed_read_files: 
+  - class: File
+    path:  /PATH_TO_/SAMPLE_R1.fastq.gz
+  - class: File
+    path:  /PATH_TO_/SAMPLE_R2.fastq.gz
 
 ```
 
