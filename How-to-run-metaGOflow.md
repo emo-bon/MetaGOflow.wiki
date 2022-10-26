@@ -5,15 +5,21 @@ To demonstrate how one may run the metaGOflow workflow, we will use a marine Ill
 ## Using local raw data files
 
 ```
-./run_wf.sh -e ERR855786 -d output_folder -n ERR855786 -s
+./run_wf.sh -f SRR1620013_1.fastq.gz -r SRR1620013_2.fastq.gz -n prefix_for_output_files -d output_folder_name
 ```
 
 
 ## Using an ENA accession id
 
+In this case, the user may need to run either public or private data. 
+For the first case, things are quite straight forward:
+
 ```
 ./run_wf.sh -e ERR855786 -d output_folder -n ERR855786 -s
 ```
+
+In case of private data, 
+
 
 
 ## The `config.yml` file
