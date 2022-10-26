@@ -1,8 +1,8 @@
+# metaGOflow wiki
 * [Installation][installation]
   * [Dependencies][installation-dependencies]
   * [Init the workflow][installation-init-workflow]
   * [Run tests][installation-tests]
-# metaGOflow wiki
 * [metaGOflow overview][overview]
   * [Input][input]
   * [Output][output]
