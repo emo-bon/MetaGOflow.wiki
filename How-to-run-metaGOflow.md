@@ -20,14 +20,5 @@ To demonstrate how one may run the metaGOflow workflow, we will use a marine Ill
 
 
 
-## metaGOflow arguments
-
-| argument  | description |
-|-----------|:------:|
-| -n |        |
-| -s |        |
-| -d |        |
-| -f |        |
-| -r |        |
-
+## The `config.yml` file
 
