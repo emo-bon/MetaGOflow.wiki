@@ -99,6 +99,8 @@ For example, in case of [SLURM](https://slurm.schedmd.com/documentation.html) yo
 Apparently, you need to make sure that in the node metaGOflow will run, all its dependencies will be fulfilled. 
 We advise you to contact your HPC system administrators, for guidance on how to submit jobs as each HPC may use a different workload manager. 
 
+> Attention! For SLURM users, `RuntimeError`, slurm currently does not support shared caching, because it does not support cleaning up a worker after the last job finishes. Set the `--disableCaching` flag if you want to use this batch system.
+
 ## Docker or Singularity 
 
 metaGOflow supports both Docker (default) and Singularity container technologies. 
@@ -118,4 +120,7 @@ To make things easier, we have built the [get_singularity_images.sh](https://git
 cd Installation
 bash get_singularity_images.sh
 ```
+
+> In case you are using Docker, it is strongly recommended to avoid installing it through `snap`.
+
 Now, you are ready to run metaGOflow with Singularity!
