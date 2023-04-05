@@ -1,7 +1,7 @@
 # metaGOflow wiki
 * [Installation][installation]
   * [Dependencies][installation-dependencies]
-  * [Init the workflow][installation-init-workflow]
+  * [Set up the environment][installation-init-workflow]
   * [Run tests][installation-tests]
 * [metaGOflow overview][overview]
   * [Input][input]
@@ -21,7 +21,7 @@
 [provenance]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#provenance
 [installation]: https://github.com/emo-bon/pipeline-v5/wiki/Installation
 [installation-dependencies]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#dependencies
-[installation-init-workflow]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#init-the-workflow
+[installation-init-workflow]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#set-up-the-environment
 [installation-tests]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#run-tests
 [run-wf]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow
 [run-wf-container]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#docker-or-singularity
