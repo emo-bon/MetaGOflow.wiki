@@ -1,6 +1,6 @@
 ## Dependencies
 
 
-## Init the workflow
+## Set up the environment
 
 ## Run tests
