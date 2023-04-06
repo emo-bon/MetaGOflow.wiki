@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let us know at [help@embrc.org](mailto:help@embrc.org) or at [haris.zafeiropoulos@kuleuven.be](mailto:haris.zafeiropoulos@kuleuven.be)
+Anything unclear or inaccurate? Please let us know at [help@embrc.org](mailto:help@embrc.org).
