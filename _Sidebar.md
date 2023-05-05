@@ -13,7 +13,7 @@
   * [The `config.yml` file][run-wf-config]
   * [Run in an HPC][run-wf-hpc]
   * [Docker or Singularity][run-wf-container]
-* [Common errors]
+* [Common errors][common-errors]
 
 [overview]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview
 [input]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#input
