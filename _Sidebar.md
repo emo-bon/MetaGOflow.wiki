@@ -29,3 +29,4 @@
 [run-wf-ena]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#using-an-ena-accession-id
 [run-wf-hpc]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#run-in-hpc
 [run-wf-config]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#the-configyml-file
+[common-errors]: https://github.com/emo-bon/pipeline-v5/wiki/Common-errors
