@@ -19,11 +19,11 @@ metaGOflow's main input files are:
 
 | argument  | description |
 |-----------|:------:|
-| -n |        |
-| -s |        |
-| -d |        |
-| -f |        |
-| -r |        |
+| -n | (Optional) Defines the prefix of the output file (e.g. a sample ID) |
+| -s | (Optional) Running `metaGOflow` using Singularity rather than Docker (default) |
+| -d | (Required) Defines the output folder name |
+| -f | (Required) The path of the `.gz` file containing the forward reads |
+| -r | (Required) The path of the `.gz` file containing the reverse reads |     |
 
 
 ### The `config.yml` file
