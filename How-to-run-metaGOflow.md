@@ -71,7 +71,7 @@ processed_read_files:
 
 Have a thorough look on the notes at the `config.yml` file regarding which files are required to perform the various steps. 
 
-> Attention! Note that paths used in config.yml are relative paths to the output folder of your run. So, for instance, if you need to access files in folders of the previous runs on the same level, you should add ../path/to/previous/run/files/.
+> Attention! Note that paths used in config.yml are relative paths to the output folder of your run (-d argument). So, for instance, if you need to access files in folders of the previous runs on the same level, you should add ../path/to/previous/run/files/.
 
 ## Run in HPC
 
