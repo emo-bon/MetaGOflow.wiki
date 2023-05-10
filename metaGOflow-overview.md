@@ -17,13 +17,33 @@ metaGOflow's main input files are:
 
 ### metaGOflow arguments
 
-| argument  | description |
-|-----------|:------:|
-| -n | (Optional) Defines the prefix of the output file (e.g. a sample ID) |
-| -s | (Optional) Running `metaGOflow` using Singularity rather than Docker (default) |
-| -d | (Required) Defines the output folder name |
-| -f | (Required) The path of the `.gz` file containing the forward reads |
-| -r | (Required) The path of the `.gz` file containing the reverse reads |     |
+`metaGOflow` gets only a short list of arguments through the CLI that are strongly related to how it is going to be performed. 
+You need to specify the raw data to be used.
+In case you need to fetch private ENA data you need to use the `-p` flag. 
+If you are using Singularity, you also need to use the `-s` flag.
+
+```
+Pipeline parameters:
+  -f                  Forward reads fasta file path (mandatory if and olny if -e not used).
+  -r                  Reverse reads fasta file path (mandatory if and olny if -e not used).
+  -e                  ENA run accession number. Its raw data will be fetched and then analysed (if used, -f and -r should not me set). 
+  -d                  Output directory name (mandatory).
+  -n                  Name of run and prefix to output files (mandatory).
+  -s                  Run workflow using Singularity (Docker is the by default container technology). Works as a flag, i.e. by adding -s in your command, Singularity is going to be used
+  -p                  Use ENA private data. Works as flag.
+  -b                  Keep tmp folder. Works as flag. 
+
+Resources:
+  -m                  Memory to use to with toil --defaultMemory. (optional, default ${MEMORY})
+  -c                  Number of cpus to use with toil --defaultCores. (optional, default ${NUM_CORES})
+  -l                  Limit number of jobs to schedule. (optional, default ${LIMIT_QUEUE})
+```
+
+Here is an example of running `metaGOflow` with public data in ENA, in a Singularity cluster, without asking for the `tmp` folder to be kept. 
+
+```
+./run_wf.sh -e ERR599171 -d TARA_OCEANS_SAMPLE -n ERR599171 -s 
+```
 
 
 ### The `config.yml` file
