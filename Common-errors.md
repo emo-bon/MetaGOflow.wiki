@@ -38,5 +38,10 @@ Like in the long `min_length_required` case, the error does not kill the job!
 So again, you need to always have a look on the log file to make sure the workflow does run smoothly. 
 
 
+## Paths to intermediate files in partial running 
+
+Please remember that the files you provide in your `config.yml` file as the intermediate files produced from previous runs, 
+need to be under the output directory you are using when relative paths provided. 
+
 
 
