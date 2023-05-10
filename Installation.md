@@ -18,7 +18,7 @@ To run metaGOflow you need to make sure you have the following set on your compu
 Depending on the analysis you are about to run, disk requirements vary.
 Indicatively, you may have a look at the metaGOflow publication for computing resources used in various cases.
 
-## Installation
+## Install
 
 ### Get the EOSC-Life marine GOs workflow
 
