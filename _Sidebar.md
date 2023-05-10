@@ -1,8 +1,7 @@
 # metaGOflow wiki
 * [Installation][installation]
   * [Dependencies][installation-dependencies]
-  * [Set up the environment][installation-set-up-the-environment]
-  * [Run tests][installation-tests]
+  * [Install][install]
 * [metaGOflow overview][overview]
   * [Input][input]
   * [Output][output]
@@ -21,8 +20,7 @@
 [provenance]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#provenance
 [installation]: https://github.com/emo-bon/pipeline-v5/wiki/Installation
 [installation-dependencies]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#dependencies
-[installation-set-up-the-environment]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#set-up-the-environment
-[installation-tests]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#run-tests
+[installation-install]: https://github.com/emo-bon/pipeline-v5/wiki/Installation#install
 [run-wf]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow
 [run-wf-container]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#docker-or-singularity
 [run-wf-local]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#using-local-raw-data-files
