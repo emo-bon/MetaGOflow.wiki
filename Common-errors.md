@@ -41,7 +41,14 @@ So again, you need to always have a look on the log file to make sure the workfl
 ## Paths to intermediate files in partial running 
 
 Please remember that the files you provide in your `config.yml` file as the intermediate files produced from previous runs, 
-need to be under the output directory you are using when relative paths provided. 
+need to be under the same directory where the `run_wf.sh` script is located (`base_path`).
+`metaGOflow` has as base path the output directory, so in case you have your files in another folder (that is still located under the `base_path`) you should have something like
+
+```
+processed_read_files: 
+  - class: File
+    path: ../<my-folder>/<my-intermediate-file> 
+```
 
 
 
