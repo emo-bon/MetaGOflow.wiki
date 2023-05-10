@@ -112,10 +112,10 @@ This is an example case of the `.zip` content from  a complete run of the workfl
 │           └── krona.html
 └── ro-crate-metadata.json
 
-
-
 ```
 
-## Provenance
 
+The `ro-crate-metadata.json` file includes metadata about the sample (link to its ENA record)
+and about the `metaGOflow` version. 
+A copy of the `config.yml` file is also included so one can reproduce the analysis. 
 
