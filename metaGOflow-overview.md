@@ -58,7 +58,7 @@ This would lead `metaGOflow` to fail.
 You need to consider your data first as well as your computing environment, especially for the case of the functional annotation step, and fill in the `config.yml` file properly. 
 
 
-## Output (RO-Crate)
+## Output
 
 `metaGOflow` will return a `.zip` file that is a compressed [RO-Crate](https://www.researchobject.org/). 
 This is an example case of the `.zip` content from  a complete run of the workflow:
