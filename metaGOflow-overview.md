@@ -58,9 +58,9 @@ This would lead `metaGOflow` to fail.
 You need to consider your data first as well as your computing environment, especially for the case of the functional annotation step, and fill in the `config.yml` file properly. 
 
 
-## Output
+## Output & RO-Crate
 
-`metaGOflow` will return a `.zip` file that is a compressed RO-Crate. 
+`metaGOflow` will return a `.zip` file that is a compressed [RO-Crate](https://www.researchobject.org/). 
 This is an example case of the `.zip` content from  a complete run of the workflow:
 
 ```
@@ -135,7 +135,6 @@ This is an example case of the `.zip` content from  a complete run of the workfl
 ```
 
 
-The `ro-crate-metadata.json` file includes metadata about the sample (link to its ENA record)
-and about the `metaGOflow` version. 
-A copy of the `config.yml` file is also included so one can reproduce the analysis. 
+The `ro-crate-metadata.json` file includes metadata about the sample (link to its ENA record) and about the `metaGOflow` version. 
+A copy of the `config.yml` file is also included, so one can reproduce the analysis. 
 
