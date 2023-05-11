@@ -18,16 +18,51 @@ To run metaGOflow you need to make sure you have the following set on your compu
 Depending on the analysis you are about to run, disk requirements vary.
 Indicatively, you may have a look at the metaGOflow publication for computing resources used in various cases.
 
-## Install
+## Installation
 
-### Get the EOSC-Life marine GOs workflow
+### 1. Dependencies
+
+#### Ensure that `Node.js` is installed on your system before running `metaGOflow`
+
+If you have root access to your system, you can run the commands below to install it:
+
+##### DEBIAN/UBUNTU
+```bash
+sudo apt-get update -y
+sudo apt-get install -y nodejs
+```
+
+##### RH/CentOS
+```bash
+sudo yum install rh-nodejs<stream version> (e.g. rh-nodejs10)
+```
+
+#### Setting the environment using Conda
+
+- ```bash
+  conda create -n EOSC-CWL python=3.8
+  ```
+
+- ```bash
+  conda activate EOSC-CWL
+  ```
+
+- ```bash
+  pip install cwlref-runner cwltool[all] rdflib-jsonld rocrate pyyaml
+  ```
+
+- ```bash
+conda activate EOSC-CWL
+``` 
+
+### 2. Get the EOSC-Life marine GOs workflow
 
 ```bash
 git clone https://github.com/emo-bon/MetaGOflow
 cd MetaGOflow
 ```
 
-### Download necessary databases (~160GB)
+### 3. Download necessary databases (~160GB)
 
 You can download databases for the EOSC-Life GOs workflow by running the
 `download_dbs.sh` script under the `Installation` folder.
