@@ -12,7 +12,9 @@
   * [The `config.yml` file][run-wf-config]
   * [Run in an HPC][run-wf-hpc]
   * [Docker or Singularity][run-wf-container]
+* [Best practices][best-practices]
 * [Common errors][common-errors]
+
 
 [overview]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview
 [input]: https://github.com/emo-bon/pipeline-v5/wiki/metaGOflow-overview#input
@@ -28,3 +30,4 @@
 [run-wf-hpc]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#run-in-hpc
 [run-wf-config]: https://github.com/emo-bon/pipeline-v5/wiki/How-to-run-metaGOflow#the-configyml-file
 [common-errors]: https://github.com/emo-bon/pipeline-v5/wiki/Common-errors
+[best-practices]: https://github.com/emo-bon/MetaGOflow/wiki/Best-practices
