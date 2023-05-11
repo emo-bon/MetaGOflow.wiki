@@ -51,10 +51,6 @@ sudo yum install rh-nodejs<stream version> (e.g. rh-nodejs10)
   pip install cwlref-runner cwltool[all] rdflib-jsonld rocrate pyyaml
   ```
 
-- ```bash
-conda activate EOSC-CWL
-``` 
-
 ### 2. Get the EOSC-Life marine GOs workflow
 
 ```bash
