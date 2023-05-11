@@ -4,7 +4,7 @@
   * [Install][installation-install]
 * [metaGOflow overview][overview]
   * [Input][input]
-  * [Output][output-ro-crate]
+  * [Output][output]
 * [How to run metaGOflow][run-wf]
   * [Using local files][run-wf-local]
   * [Using ENA accession number][run-wf-ena]
