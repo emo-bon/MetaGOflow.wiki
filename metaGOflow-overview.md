@@ -82,9 +82,7 @@ This is an example case of the `.zip` content from  a complete run of the workfl
 │   ├── fastp.html
 │   ├── final.contigs.fa
 │   ├── functional-annotation
-│   │   ├── ERR599171.merged_CDS.I5.tsv.chunks
 │   │   ├── ERR599171.merged_CDS.I5.tsv.gz
-│   │   ├── ERR599171.merged.hmm.tsv.chunks
 │   │   ├── ERR599171.merged.hmm.tsv.gz
 │   │   ├── ERR599171.merged.summary.go
 │   │   ├── ERR599171.merged.summary.go_slim
