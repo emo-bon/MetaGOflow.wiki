@@ -133,6 +133,77 @@ This is an example case of the `.zip` content from  a complete run of the workfl
 ```
 
 
+| Data product                                              | Description                                                         |
+|-----------------------------------------------------------|---------------------------------------------------------------------|
+| ├── config.yml                                            | metaGOflow configuration file                                       |
+| ├── ERR599171.yml                                         |                                                                     |
+| ├── results                                               |                                                                     |
+| │   ├── ERR599171_1.fastq.trimmed.fasta                   | Filtered .fastq file of the forward (R1) reads                      |
+| │   ├── ERR599171_1.fastq.trimmed.qc_summary              | Summary with statistics of the forward (R1) reads                   |
+| │   ├── ERR599171_2.fastq.trimmed.fasta                   | Filtered .fastq file of the reverse (R2) reads                      |
+| │   ├── ERR599171_2.fastq.trimmed.qc_summary              | Summary with statistics of the reverse (R2) reads                   |
+| │   ├── ERR599171.merged_CDS.faa                          | Aminoacid coding sequences                                          |
+| │   ├── ERR599171.merged_CDS.ffn                          | Nucleotide coding sequences                                         |
+| │   ├── ERR599171.merged.cmsearch.all.tblout.deoverlapped | Sequence hits against covariance model databases                    |
+| │   ├── ERR599171.merged.fasta                            | Merged filtered sequences                                           |
+| │   ├── ERR599171.merged.motus.tsv                        | Merged sequences MOTUs                                              |
+| │   ├── ERR599171.merged.qc_summary                       | Quality control (QC) summary of the merged sequences                |
+| │   ├── ERR599171.merged.unfiltered_fasta                 | Merged sequences that did not pass the filtering                    |
+| │   ├── fastp.html                                        | FASTP analysis of raw sequence data                                 |
+| │   ├── final.contigs.fa                                  | FASTA formatted contig sequences                                    |
+| │   ├── functional-annotation                             | Functional annotation results                                       |
+| │   │   ├── ERR599171.merged_CDS.I5.tsv.chunks            |                                                                     |
+| │   │   ├── ERR599171.merged_CDS.I5.tsv.gz                | Merged contigs CDS I5 summary                                       |
+| │   │   ├── ERR599171.merged.hmm.tsv.chunks               |                                                                     |
+| │   │   ├── ERR599171.merged.hmm.tsv.gz                   | Merged contigs HMM summary                                          |
+| │   │   ├── ERR599171.merged.summary.go                   | Gene Ontology annotation summary                                    |
+| │   │   ├── ERR599171.merged.summary.go_slim              | GO slim annotation summary                                          |
+| │   │   ├── ERR599171.merged.summary.ips                  | InterProScan annotation summary                                     |
+| │   │   ├── ERR599171.merged.summary.ko                   | KO annotation summary                                               |
+| │   │   ├── ERR599171.merged.summary.pfam                 | Pfam annotation summary                                             |
+| │   │   ├── ERR599171.merged.emapper.summary.eggnog       | eggNOG annotation summary                                           |
+| │   │   └── stats                                         |                                                                     |
+| │   │       ├── go.stats                                  | Gene Ontology (GO) annotation summary statistics                    |
+| │   │       ├── interproscan.stats                        | InterProScan annotation summary statistics                          |
+| │   │       ├── ko.stats                                  | Kegg Orthology (KO) annotation summary statistics                   |
+| │   │       ├── orf.stats                                 | Open Reading Frame (ORF) annotation summary statistics              |
+| │   │       └── pfam.stats                                | Pfam annotation summary statistics                                  |
+| │   ├── RNA-counts                                        | Numbers of RNAs counted                                             |
+| │   ├── sequence-categorisation                           | Sequence categorisation                                             |
+| │   │   ├── 5_8S.fa.gz                                    | 5.8S ribosomal RNA sequences                                        |
+| │   │   ├── alpha_tmRNA.RF01849.fasta.gz                  | Predicted Alphaproteobacteria transfer-messenger RNA (RF01849)      |
+| │   │   ├── Bacteria_large_SRP.RF01854.fasta.gz           | Predicted Bacterial large signal recognition particle RNA (RF01854) |
+| │   │   ├── Bacteria_small_SRP.RF00169.fasta.gz           | Predicted Bacterial small signal recognition particle RNA (RF00169) |
+| │   │   ├── cyano_tmRNA.RF01851.fasta.gz                  | Predicted Cyanobacteria transfer-messenger RNA (RF01851)            |
+| │   │   ├── LSU_rRNA_archaea.RF02540.fa.gz                | Predicted Archaeal large subunit ribosomal RNA (RF02540)            |
+| │   │   ├── LSU_rRNA_bacteria.RF02541.fa.gz               | Predicted Bacterial large subunit ribosomal RNA (RF02541)           |
+| │   │   ├── LSU_rRNA_eukarya.RF02543.fa.gz                | Predicted Eukaryotic large subunit ribosomal RNA (RF02543)          |
+| │   │   ├── RNaseP_bact_a.RF00010.fasta.gz                | Predicted Bacterial RNase P class A (RF00010)                       |
+| │   │   ├── SSU_rRNA_archaea.RF01959.fa.gz                | Predicted Archaeal small subunit ribosomal RNA (RF01959)            |
+| │   │   ├── SSU_rRNA_bacteria.RF00177.fa.gz               | Predicted Bacterial small subunit ribosomal RNA (RF00177)           |
+| │   │   ├── SSU_rRNA_eukarya.RF01960.fa.gz                | Predicted Eukaryotic small subunit ribosomal RNA (RF01960)          |
+| │   │   ├── tmRNA.RF00023.fasta.gz                        | Predicted transfer-messenger RNA (RF00023)                          |
+| │   │   ├── tRNA.RF00005.fasta.gz                         | Predicted transfer RNA (RF00005)                                    |
+| │   │   └── tRNA-Sec.RF01852.fasta.gz                     | Predicted Selenocysteine transfer RNA (RF01852)                     |
+| │   └── taxonomy-summary                                  |                                                                     |
+| │       ├── LSU                                           |                                                                     |
+| │       │   ├── ERR599171.merged_LSU.fasta.mseq.gz        | LSU rRNA sequences used for taxonomic indentification               |
+| │       │   ├── ERR599171.merged_LSU.fasta.mseq_hdf5.biom | OTUs and taxonomic assignments for LSU rRNA (hdf5 formatted BIOM)   |
+| │       │   ├── ERR599171.merged_LSU.fasta.mseq_json.biom | OTUs and taxonomic assignments for LSU rRNA (json formatted BIOM)   |
+| │       │   ├── ERR599171.merged_LSU.fasta.mseq.tsv       | Tab-separated formatted taxon counts for LSU rRNA sequences         |
+| │       │   ├── ERR599171.merged_LSU.fasta.mseq.txt       | Text-based taxon counts for LSU rRNA sequences                      |
+| │       │   └── krona.html                                | Ιnteractive krona charts for LSU rRNA taxonomic inventory           |
+| │       └── SSU                                           |                                                                     |
+| │           ├── ERR599171.merged_SSU.fasta.mseq.gz        | SSU rRNA sequences used for taxonomic indentification               |
+| │           ├── ERR599171.merged_SSU.fasta.mseq_hdf5.biom | OTUs and taxonomic assignments for SSU rRNA (hdf5 formatted BIOM)   |
+| │           ├── ERR599171.merged_SSU.fasta.mseq_json.biom | OTUs and taxonomic assignments for SSU rRNA (json formatted BIOM)   |
+| │           ├── ERR599171.merged_SSU.fasta.mseq.tsv       | Tab-separated formatted taxon counts for SSU rRNA sequences         |
+| │           ├── ERR599171.merged_SSU.fasta.mseq.txt       | Text-based taxon counts for SSU rRNA sequences                      |
+| │           └── krona.html                                | Ιnteractive krona charts for SSU rRNA taxonomic inventory           |
+| └── ro-crate-metadata.json                                | JSON-LD file describing the structure of the RO-Crate               |
+
+
+
 The `ro-crate-metadata.json` file includes metadata about the sample (link to its ENA record) and about the `metaGOflow` version. 
 A copy of the `config.yml` file is also included, so one can reproduce the analysis. 
 
