@@ -24,7 +24,7 @@ git clone https://github.com/emo-bon/MetaGOflow
 cd MetaGOflow
 ```
 
-### Download necessary databases (~235GB)
+### Download necessary databases (~160GBGB)
 
 You may download the required databases by running the `download_dbs.sh` script under the `Installation` folder.
 
